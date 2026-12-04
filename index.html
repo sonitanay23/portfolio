@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tanay Soni · Computer Engineering student, builder</title>
-<meta name="description" content="Tanay Soni: B.Tech Computer Engineering student at Sardar Patel Institute of Technology, Mumbai. Builder of Canon, 3rd place at CodeAxis.">
+<meta name="description" content="Tanay Soni: B.Tech Computer Engineering student at SPIT, Mumbai. Builder of Canon (3rd at CodeAxis), Kosh (top 5, Agentic AI Hackathon) and Samooh Khata (finalist, Scaler × Wispr).">
 <meta property="og:title" content="Tanay Soni">
-<meta property="og:description" content="Computer Engineering student at SPIT Mumbai. Built Canon, an AI brand-governance platform that placed 3rd at CodeAxis.">
+<meta property="og:description" content="Computer Engineering student at SPIT Mumbai. I build AI agents, voice apps and full-stack products, with hackathon results to show for it.">
 <meta property="og:image" content="https://tanaysoni.xyz/assets/canon-review.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -122,6 +122,27 @@ h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); letter-spacing: -.035em; line-height
 .place.fin { border-color: rgba(63,208,138,.6); color: var(--green); }
 @media (max-width: 900px) { .feature.alt { grid-template-columns: 1fr; } .feature.alt .pipe { order: 2; } }
 
+/* voice panel (Samooh Khata) */
+.voice { background: linear-gradient(150deg, #2a1d12, #2b1a33 55%, #161c3a); padding: 28px; display: flex; flex-direction: column; gap: 10px; justify-content: center; position: relative; }
+.bub { max-width: 86%; padding: .6rem .85rem; border-radius: 14px; font-size: .88rem; line-height: 1.45; }
+.bub.me { align-self: flex-start; background: rgba(255,255,255,.07); border: 1px solid var(--line2); color: var(--ink); border-bottom-left-radius: 4px; }
+.bub.me::before { content: "🎙 "; }
+.bub.app { align-self: flex-end; background: rgba(245,196,94,.14); border: 1px solid rgba(245,196,94,.45); color: #ffe7b0; border-bottom-right-radius: 4px; }
+.bub.app::before { content: "🔊 "; }
+.entry { display: flex; justify-content: space-between; align-items: center; padding: .55rem .8rem; border-radius: 10px; font: 500 .8rem/1 var(--mono); }
+.entry.sv { background: rgba(63,208,138,.12); border: 1px solid rgba(63,208,138,.5); color: #c8f5df; }
+.entry.ln { background: rgba(255,122,92,.12); border: 1px solid rgba(255,122,92,.5); color: #ffd3c7; }
+@media (prefers-reduced-motion: no-preference) { .voice > * { animation: stin .6s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i) * 140ms + 300ms); } }
+/* tools panel (Kosh) */
+.tools { background: linear-gradient(150deg, #10261d, #132036 60%, #1c1b3a); padding: 28px; display: flex; flex-direction: column; gap: 12px; justify-content: center; }
+.tools .q { font-size: .92rem; color: var(--ink); background: rgba(255,255,255,.06); border: 1px solid var(--line2); padding: .65rem .85rem; border-radius: 12px; }
+.tools .calls { display: flex; flex-wrap: wrap; gap: .4rem; }
+.tools .calls span { font: 500 .74rem/1 var(--mono); padding: .42rem .6rem; border-radius: 8px; background: rgba(91,124,255,.14); border: 1px solid rgba(91,124,255,.45); color: #cdd8ff; }
+.tools .calls span::before { content: "⚙ "; }
+.tools .a { font-size: .88rem; color: var(--ink2); border-left: 2px solid var(--green); padding-left: .8rem; }
+.tools .guard { font-size: .82rem; color: #ffd3c7; background: rgba(255,122,92,.1); border: 1px solid rgba(255,122,92,.45); padding: .55rem .8rem; border-radius: 10px; }
+@media (max-width: 900px) { .feature.alt .tools { order: 2; } }
+
 /* project grid */
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; margin-top: 16px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 24px; position: relative; overflow: hidden; transition: transform .2s, border-color .2s, box-shadow .2s; }
@@ -130,6 +151,10 @@ h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); letter-spacing: -.035em; line-height
 .card h4 { margin: 0 0 .2rem; font-size: 1.15rem; letter-spacing: -.01em; }
 .card .meta { font: 500 .74rem/1.4 var(--mono); color: var(--violet); margin-bottom: .7rem; }
 .card p { color: var(--ink2); font-size: .93rem; margin: 0; }
+.grid.g2 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.card .links2 { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: 1rem; }
+.card .links2 a { font-size: .82rem; font-weight: 650; padding: .4rem .75rem; border-radius: 10px; border: 1px solid var(--line2); background: rgba(255,255,255,.04); }
+.card .links2 a:hover { border-color: rgba(255,255,255,.35); }
 .card .k { display: inline-block; margin-top: 1rem; font-size: .75rem; font-weight: 650; color: var(--muted); border: 1px dashed var(--line2); padding: .25rem .55rem; border-radius: 99px; }
 
 /* skills */
@@ -174,7 +199,7 @@ footer { color: var(--muted); font-size: .85rem; padding: 36px 0 44px; text-alig
 @media (max-width: 900px) {
   .hero, .feature, .two { grid-template-columns: 1fr; }
   .hero { padding: 56px 0 40px; gap: 36px; }
-  .grid { grid-template-columns: 1fr; }
+  .grid, .grid.g2 { grid-template-columns: 1fr; }
   .skills { grid-template-columns: 1fr 1fr; }
   .shots { min-height: 300px; }
   .links a:not(.keep) { display: none; }
@@ -207,9 +232,9 @@ footer { color: var(--muted); font-size: .85rem; padding: 36px 0 44px; text-alig
 <main id="top" class="wrap">
   <header class="hero">
     <div>
-      <span class="pill rv"><b>New</b> 3rd at CodeAxis · finalist at BITS Pilani's Next Signal</span>
+      <span class="pill rv"><b>New</b> Top 5 with Kosh · Finalist at Scaler × Wispr with Samooh Khata</span>
       <h1 class="rv" style="--d:1">I build software that<br><span class="serif grad">thinks before it ships.</span></h1>
-      <p class="lede rv" style="--d:2">I'm Tanay, a Computer Engineering student at Sardar Patel Institute of Technology, Mumbai. I like turning messy real-world problems into working products: AI checks for brand content, a research agent that argues with itself, marketplaces for farmers, and machine-learning ideas that started as a hunch.</p>
+      <p class="lede rv" style="--d:2">I'm Tanay, a Computer Engineering student at Sardar Patel Institute of Technology, Mumbai. I like turning messy real-world problems into working products: a voice ledger for women's self-help groups, an AI finance coach that learns from your bank data, a research agent that argues with itself, and a neural-net library I wrote from scratch to really understand machine learning.</p>
       <div class="cta rv" style="--d:3">
         <a class="btn primary" href="#work">See my work</a>
         <a class="btn" href="https://github.com/sonitanay23" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
@@ -253,9 +278,9 @@ footer { color: var(--muted); font-size: .85rem; padding: 36px 0 44px; text-alig
           <a class="btn" href="https://github.com/sonitanay23/CANON" target="_blank" rel="noopener">Source code</a>
         </div>
       </div>
-      <div class="shots" aria-hidden="true">
-        <img class="s1" src="assets/canon-review.jpg" alt="" loading="lazy">
-        <img class="s2" src="assets/canon-verify.jpg" alt="" loading="lazy">
+      <div class="shots">
+        <img class="s1" src="assets/canon-review.jpg" alt="Canon review screen flagging issues in a marketing draft" loading="lazy">
+        <img class="s2" src="assets/canon-verify.jpg" alt="Canon public verification page showing an approval seal" loading="lazy">
         <span class="place">🏆 3rd place · CodeAxis</span>
       </div>
     </article>
@@ -289,27 +314,89 @@ footer { color: var(--muted); font-size: .85rem; padding: 36px 0 44px; text-alig
       </div>
     </article>
 
-    <div class="grid">
+    <article class="feature rv" style="margin-top:16px">
+      <div class="txt">
+        <span class="eyebrow" style="color:var(--gold)">Selected · Finalist · Scaler × Wispr hackathon</span>
+        <h3>Samooh Khata <span class="serif" style="font-size:.7em;color:var(--muted)">समूह खाता</span></h3>
+        <p>A <b style="color:var(--ink)">voice-first ledger for women's self-help groups</b> in India. Members speak savings, loans and repayments in Hindi, Marathi or English; the app confirms each entry out loud, keeps the books, and reads the summary to the whole group when the meeting ends.</p>
+        <ul>
+          <li><b>Understands real speech without an API key:</b> my own parser handles Devanagari and Latin script mixed in one sentence, spoken number words like “dhai hazaar”, and phonetic name matching (Sunita = Suneeta = सुनीता)</li>
+          <li><b>Built for noisy meetings:</b> low-confidence speech is asked again, similar names trigger “which Sunita?”, and unusually large amounts need explicit confirmation</li>
+          <li><b>Real SHG maths:</b> group fund, loans only from cash on hand with leader approval, flat-interest installments and a year-end share-out per member</li>
+          <li><b>Trustworthy books:</b> entries are never edited or deleted; corrections are linked entries. Audio is never stored, and it works offline as a PWA</li>
+        </ul>
+        <div class="stack"><span>JavaScript</span><span>Node.js</span><span>Web Speech API</span><span>speechSynthesis</span><span>Service worker</span><span>Docker</span></div>
+        <div class="cta" style="margin-top:0">
+          <a class="btn primary" href="https://github.com/sonitanay23/samooh-khata" target="_blank" rel="noopener">Source code ↗</a>
+        </div>
+      </div>
+      <div class="voice" aria-label="Example Samooh Khata conversation">
+        <div class="bub me" style="--i:0">Kamla ne 200 rupaye jama kiye</div>
+        <div class="bub app" style="--i:1">Kamla, 200 रुपये बचत। सही है?</div>
+        <div class="bub me" style="--i:2">Haan</div>
+        <div class="entry sv" style="--i:3"><span>SAVINGS · Kamla</span><span>+ ₹200</span></div>
+        <div class="bub me" style="--i:4">Rekha ko 5000 ka loan, 2 percent byaaj, 10 mahine</div>
+        <div class="entry ln" style="--i:5"><span>LOAN · Rekha · needs leader approval</span><span>₹5,000</span></div>
+        <span class="place fin" style="position:static;margin-top:6px;align-self:flex-start;--i:6">★ Finalist · India Runs on Voice</span>
+      </div>
+    </article>
+
+    <article class="feature alt rv" style="margin-top:16px">
+      <div class="txt">
+        <span class="eyebrow" style="color:var(--green)">Top 5 · Product Space Agentic AI Hackathon</span>
+        <h3>Kosh</h3>
+        <p>A personal finance coach with a <b style="color:var(--ink)">living model of your money</b>. Drop in messy bank PDFs, CSV exports or transaction SMS, and Kosh categorizes every rupee, learns from your corrections, catches subscription changes and runs what-if plans, with an agentic AI coach working over your real numbers.</p>
+        <ul>
+          <li><b>Ingests messy Indian bank data:</b> PDF statements (including password-protected ones), auto-detected CSV layouts and HDFC/ICICI/SBI-style SMS, with duplicates removed</li>
+          <li><b>Learns as you correct it:</b> fix one category and Kosh writes a merchant rule, applies it to past transactions and uses it on every future import</li>
+          <li><b>Tool-using agent coach</b> with 9 tools (what-if simulation, budgets, goals, transaction search…) shown as chips so you can see the agent's work, with an offline fallback that needs no key</li>
+          <li><b>Three-layer guardrail:</b> it teaches concepts and models scenarios but never recommends specific securities</li>
+        </ul>
+        <div class="stack"><span>JavaScript</span><span>LLM tool use</span><span>Claude / OpenAI-compatible APIs</span><span>pdf.js</span><span>Chart.js</span></div>
+        <div class="cta" style="margin-top:0">
+          <a class="btn primary" href="https://github.com/sonitanay23/kosh-finance-coach" target="_blank" rel="noopener">Source code ↗</a>
+        </div>
+      </div>
+      <div class="tools" aria-label="Example Kosh coach exchange">
+        <div class="q">“What if my rent goes up 10%?”</div>
+        <div class="calls"><span>get_overview</span><span>get_category_spend</span><span>run_what_if</span></div>
+        <div class="a">Free cash drops each month and your Japan-trip goal moves later. The scenario is loaded in the Planner if you want to adopt it.</div>
+        <div class="q">“Which stocks should I buy?”</div>
+        <div class="guard">🛡 Guardrail: Kosh explains concepts and runs a generic illustration, but never names securities.</div>
+        <span class="place fin" style="position:static;margin-top:4px;align-self:flex-start">★ Top 5 · Agentic AI Hackathon</span>
+      </div>
+    </article>
+
+    <div class="grid g2">
       <div class="card rv" style="--d:0">
+        <div class="ico">💊</div>
+        <h4>CareCircle</h4>
+        <div class="meta">PromptWars Catalyst challenge · Live on Google Cloud</div>
+        <p>Shared medication and care management for elderly people, their family and caretakers, with the elder in charge: family edits wait for the elder's approval. Escalating email reminders with one-tap “I've taken it” links, Gemini prescription scanning (drafts only, a person confirms), read-aloud in Indian languages and a medical ID with QR code.</p>
+        <div class="stack" style="margin:1rem 0 0"><span>Node.js</span><span>Express</span><span>Cloud Run</span><span>Firestore</span><span>Gemini API</span><span>148 tests · 98.5% coverage</span></div>
+        <div class="links2"><a href="https://carecircle-dqjzfm3zpq-el.a.run.app" target="_blank" rel="noopener">Live app ↗</a><a href="https://github.com/sonitanay23/carecircle" target="_blank" rel="noopener">Source</a></div>
+      </div>
+      <div class="card rv" style="--d:1">
+        <div class="ico">🧠</div>
+        <h4>mygrad</h4>
+        <div class="meta">Learning ML · Built from scratch</div>
+        <p>My own autograd engine and neural-net library, started from Karpathy's micrograd and extended into a NumPy tensor library with broadcasting-aware gradients, fused softmax cross-entropy, SGD with momentum and Adam. Trains to about 98% test accuracy on handwritten digits; gradients are checked against PyTorch and finite differences.</p>
+        <div class="stack" style="margin:1rem 0 0"><span>Python</span><span>NumPy</span><span>pytest</span><span>MNIST</span></div>
+        <div class="links2"><a href="https://github.com/sonitanay23/MyGrad" target="_blank" rel="noopener">Source ↗</a></div>
+      </div>
+      <div class="card rv" style="--d:0">
+        <div class="ico">🔎</div>
+        <h4>UnvibeCode bug investigation</h4>
+        <div class="meta">UnvibeCode Engineering Challenge 2026 · Issue filed</div>
+        <p>Found and filed a real bug in UnvibeCode 0.3.15: file paths were matched by raw substring, so <code>border.py</code> got labelled as payment code and <code>authors.py</code> as auth code, and those false labels reached the LLM. Traced it end to end, measured it on 11 real repos (17 files in Textual) and prototyped a fix.</p>
+        <div class="links2"><a href="https://github.com/FinanceFlash/unvibecode/issues/483" target="_blank" rel="noopener">Issue #483 ↗</a><a href="https://github.com/sonitanay23/unvibecode-track1-investigation" target="_blank" rel="noopener">Write-up</a></div>
+      </div>
+      <div class="card rv" style="--d:1">
         <div class="ico">🌾</div>
         <h4>FarmLink AI</h4>
         <div class="meta">Smart India Hackathon 2026 · Prototype</div>
         <p>An AI-powered agricultural marketplace connecting farmers with verified buyers, with price prediction, buyer matching, logistics coordination and payment tracking. I designed the UI/UX flows and presented it at SIH 2026.</p>
         <div class="stack" style="margin:1rem 0 0"><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Figma</span></div>
-      </div>
-      <div class="card rv" style="--d:1">
-        <div class="ico">♻️</div>
-        <h4>AI Waste Sorting</h4>
-        <div class="meta">Concept · Computer vision + ML</div>
-        <p>A system that uses computer vision and machine learning to recognise waste on a line and route it to the right bin, so segregation happens automatically instead of by hand.</p>
-        <span class="k">Idea stage</span>
-      </div>
-      <div class="card rv" style="--d:2">
-        <div class="ico">💡</div>
-        <h4>Auto Light Switch</h4>
-        <div class="meta">Hardware · Electronics</div>
-        <p>A circuit design that senses ambient light and switches lights on at dusk and off at dawn, with no manual switching and no wasted power during the day.</p>
-        <span class="k">Circuit design</span>
       </div>
     </div>
   </section>
@@ -319,14 +406,14 @@ footer { color: var(--muted); font-size: .85rem; padding: 36px 0 44px; text-alig
     <h2>Skills</h2>
     <p class="sub">What I use to build things, grouped by what it's for.</p>
     <div class="skills">
-      <div class="sk rv" style="--d:0"><h4>Languages</h4><div class="chips"><span class="hot">Python</span><span>C</span><span>Java</span><span>SQL</span></div></div>
-      <div class="sk rv" style="--d:1"><h4>AI &amp; data</h4><div class="chips"><span class="hot">Machine learning basics</span><span class="hot">AI agents</span><span>LLM APIs (Gemini, Groq)</span><span>Computer vision</span><span>NumPy</span></div></div>
-      <div class="sk rv" style="--d:2"><h4>Web &amp; backend</h4><div class="chips"><span>Flask</span><span>FastAPI</span><span>React</span><span>REST APIs</span><span>Web scraping</span></div></div>
-      <div class="sk rv" style="--d:3"><h4>Data &amp; tools</h4><div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>SQLite</span><span>Git &amp; GitHub</span><span>Figma</span><span>yfinance</span></div></div>
+      <div class="sk rv" style="--d:0"><h4>Languages</h4><div class="chips"><span class="hot">Python</span><span class="hot">JavaScript</span><span>C++</span><span>C</span><span>Java</span><span>SQL</span><span>HTML &amp; CSS</span><span>Bash</span></div></div>
+      <div class="sk rv" style="--d:1"><h4>AI &amp; data</h4><div class="chips"><span class="hot">AI agents &amp; tool use</span><span>LLM APIs (Gemini, Groq, Claude, OpenAI)</span><span>Neural nets from scratch</span><span>NumPy</span><span>Computer vision</span><span>Speech (Web Speech API)</span></div></div>
+      <div class="sk rv" style="--d:2"><h4>Web &amp; backend</h4><div class="chips"><span class="hot">Node.js</span><span>Express</span><span>Flask</span><span>FastAPI</span><span>React</span><span>REST APIs</span><span>PWAs</span><span>Web scraping</span></div></div>
+      <div class="sk rv" style="--d:3"><h4>Cloud, data &amp; tools</h4><div class="chips"><span>Google Cloud (Cloud Run, Firestore)</span><span>Docker</span><span>GitHub Actions</span><span>PostgreSQL</span><span>SQLite</span><span>MySQL</span><span>Git</span><span>Figma</span></div></div>
     </div>
     <div class="learning rv">
       <span class="dot" aria-hidden="true"></span>
-      <p><b>Currently learning: machine learning.</b> I've covered the fundamentals and I'm applying them to projects like the waste-sorting system. Canon's image checks were my first taste of computer vision in production.</p>
+      <p><b>Currently learning: machine learning, from the ground up.</b> Instead of starting with a framework, I wrote <a href="https://github.com/sonitanay23/MyGrad" target="_blank" rel="noopener" style="text-decoration:underline">mygrad</a>, my own autograd engine and tensor library, and trained it on handwritten digits. <b>Now building:</b> my own GPT tokenizer (byte-pair encoding, like the one ChatGPT uses) and a nanoGPT-style transformer trained from scratch.</p>
     </div>
   </section>
 
@@ -345,11 +432,13 @@ footer { color: var(--muted); font-size: .85rem; padding: 36px 0 44px; text-alig
         <span class="eyebrow">Beyond code</span>
         <h2>Experience &amp; wins</h2>
         <div class="tl" style="margin-top:1.6rem">
-          <div class="it rv"><span class="when">Oct – Nov 2026</span><h4>Research Intern, SPJIMR</h4><p>S.P. Jain Institute of Management &amp; Research, Mumbai. Researched factory layout optimisation with V-shaped cross-aisle designs that shorten travel paths.</p></div>
-          <div class="it rv" style="--d:1"><span class="when">2026</span><h4>3rd place, CodeAxis Hackathon</h4><p>Led Team LazyCoderz to 3rd with Canon, earning an incubation and pre-placement offer.</p></div>
-          <div class="it rv" style="--d:1"><span class="when">2026</span><h4>Finalist, Finding the Next Signal</h4><p>ATMOS 2026, BITS Pilani Hyderabad. Built Falsify, an autonomous financial research agent, solo.</p></div>
-          <div class="it rv" style="--d:2"><span class="when">2026</span><h4>Smart India Hackathon</h4><p>Built and presented FarmLink AI.</p></div>
-          <div class="it rv" style="--d:3"><span class="when">Ongoing</span><h4>Learning machine learning</h4><p>Working through ML fundamentals in Python and applying them to computer-vision ideas like the waste-sorting system.</p></div>
+          <div class="it rv"><span class="when">Now</span><h4>Building a GPT from scratch</h4><p>After mygrad: a byte-pair-encoding tokenizer like ChatGPT's and a nanoGPT-style transformer, both in progress.</p></div>
+          <div class="it rv"><span class="when">Nov 2026</span><h4>Finalist, Scaler × Wispr “India Runs on Voice”</h4><p>Selected as a finalist with Samooh Khata, a voice-first ledger for women's self-help groups.</p></div>
+          <div class="it rv" style="--d:1"><span class="when">Nov 2026</span><h4>Top 5, Product Space Agentic AI Hackathon</h4><p>Built Kosh, a personal finance coach with an agentic AI coach and a living model of your money.</p></div>
+          <div class="it rv" style="--d:1"><span class="when">Sep – Nov 2026</span><h4>Research Intern, SPJIMR</h4><p>S.P. Jain Institute of Management &amp; Research, Mumbai. Researched factory layout optimisation with V-shaped cross-aisle designs that shorten travel paths.</p></div>
+          <div class="it rv" style="--d:2"><span class="when">2026</span><h4>3rd place, CodeAxis Hackathon</h4><p>Led Team LazyCoderz to 3rd with Canon, earning an incubation and pre-placement offer.</p></div>
+          <div class="it rv" style="--d:2"><span class="when">2026</span><h4>Finalist, Finding the Next Signal</h4><p>ATMOS 2026, BITS Pilani Hyderabad. Built Falsify, an autonomous financial research agent, solo.</p></div>
+          <div class="it rv" style="--d:3"><span class="when">2026</span><h4>More builds &amp; challenges</h4><p>CareCircle for PromptWars Catalyst, a bug filed in the UnvibeCode Engineering Challenge, and FarmLink AI at Smart India Hackathon.</p></div>
         </div>
       </div>
     </div>
